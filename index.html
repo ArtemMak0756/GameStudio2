@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+  <title>Homa Games — kısa seanslarda güçlü oynanış ve net deneyimler</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="icon" type="image/png" href="./images/main-logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Boldonse&family=Coiny&family=Hanalei+Fill&family=Heebo:wght@100..900&family=Holtwood+One+SC&family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Itim&family=Jacques+Francois+Shadow&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kavoon&family=Kumar+One&family=Kumbh+Sans:wght@100..900&family=Laila:wght@300;400;500;600;700&family=Lalezar&family=Limelight&family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Merienda:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oxygen:wght@300;400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rancho&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+  </style>
+</head>
+<body>
+<div class="wrapper">
+
+  <header class="site-header">
+    <div class="site-header__container">
+
+      <a href="index.html" class="site-header__logo">
+        <span class="site-header__logo-text">Homa Games</span>
+        <span class="site-header__logo-tag">Mobile Game Studio</span>
+      </a>
+
+      <nav class="site-header__nav">
+        <a href="games.html" class="site-header__nav-link">Oyunlar</a>
+        <a href="about.html" class="site-header__nav-link">Stüdyo</a>
+        <a href="FAQ.html" class="site-header__nav-link">SSS</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <a href="contact.html" class="site-header__cta">İletişim</a>
+
+        <button class="burger" aria-label="Menüyü aç">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+  <div class="mobile-menu">
+    <button class="mobile-menu__close" aria-label="Menüyü kapat"></button>
+
+    <nav class="mobile-menu__nav">
+      <a href="games.html" class="mobile-menu__link">Oyunlar</a>
+      <a href="about.html" class="mobile-menu__link">Stüdyo</a>
+      <a href="FAQ.html" class="mobile-menu__link">SSS</a>
+      <a href="contact.html" class="mobile-menu__cta">İletişim</a>
+    </nav>
+  </div>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero__container">
+
+        <div class="hero__top">
+          <span class="hero__badge">Homa Games</span>
+          <span class="hero__meta">Mobil Oyun Stüdyosu</span>
+        </div>
+
+        <div class="hero__grid">
+
+          <div class="hero__left">
+            <h1 class="hero__title">
+              Kısa Süreli Deneyimler.<br>
+              Kalıcı Etki.
+            </h1>
+
+            <p class="hero__lead">
+              Homa Games olarak, her oyunu kısa sürede öğrenilebilen ancak uzun vadede
+              oyuncuyu içine çeken deneyimler olarak tasarlıyoruz. Oynanış döngülerimiz;
+              net hedefler, dengeli tempo ve tekrar oynanabilirlik üzerine kuruludur.
+            </p>
+
+            <div class="hero__cta-group">
+              <a href="games.html" class="hero__cta hero__cta--primary">Oyunlara Göz At</a>
+              <a href="about.html" class="hero__cta hero__cta--ghost">Stüdyo</a>
+            </div>
+          </div>
+
+          <div class="hero__right">
+            <div class="hero__panel">
+              <p class="hero__panel-text">
+                Aksiyon, strateji ve puzzle türlerinde
+                mobil deneyimler tasarlıyoruz.
+              </p>
+
+              <div class="hero__stats">
+                <div class="hero__stat">
+                  <span class="hero__stat-value" data-count="6">0</span>
+                  <span class="hero__stat-label">Oyun</span>
+                </div>
+
+                <div class="hero__stat">
+    <span
+            class="hero__stat-value"
+            data-count="1000000"
+            data-suffix="+"
+    >0</span>
+                  <span class="hero__stat-label">İndirme</span>
+                </div>
+
+                <div class="hero__stat">
+    <span
+            class="hero__stat-value"
+            data-text="Global"
+    ></span>
+                  <span class="hero__stat-label">Oyuncu</span>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="hero__visual">
+              <div class="hero__orb hero__orb--orange"></div>
+              <div class="hero__orb hero__orb--brown"></div>
+              <img src="./images/hero-logo.png" alt="">
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="concept">
+      <div class="concept__container">
+
+        <div class="concept__header">
+          <span class="concept__badge">Oyun Felsefemiz</span>
+
+          <h2 class="concept__title">
+            Kısa Oynanışlar.<br>
+            Net Kararlar.
+            Uzun Etki.
+          </h2>
+
+          <p class="concept__intro">
+            Homa Games olarak, mobil oyuncuların sınırlı zamanını
+            merkeze alan oyunlar tasarlıyoruz. Her proje, hızlı adaptasyon
+            ile derin tekrar oynanabilirliği bir araya getirmeyi hedefler.
+          </p>
+        </div>
+
+        <div class="concept__layout">
+
+          <div class="concept__flow">
+            <div class="concept__step">
+              <span class="concept__step-index">01</span>
+              <div class="concept__step-content">
+                <h3 class="concept__step-title">Hızlı Başlangıç</h3>
+                <p class="concept__step-text">
+                  Oyuncu, ilk saniyelerde temel mekaniği kavrar.
+                  Uzun öğreticiler yerine sezgisel yönlendirme kullanılır.
+                </p>
+              </div>
+            </div>
+
+            <div class="concept__step">
+              <span class="concept__step-index">02</span>
+              <div class="concept__step-content">
+                <h3 class="concept__step-title">Akıcı Tempo</h3>
+                <p class="concept__step-text">
+                  Oyun ilerledikçe tempo artar, ancak kontrol duygusu kaybolmaz.
+                  Zorluk eğrisi oyuncunun kararlarıyla şekillenir.
+                </p>
+              </div>
+            </div>
+
+            <div class="concept__step">
+              <span class="concept__step-index">03</span>
+              <div class="concept__step-content">
+                <h3 class="concept__step-title">Tekrar Oynama İsteği</h3>
+                <p class="concept__step-text">
+                  Kısa oturumlar, daha iyi sonuçlar elde etme motivasyonu yaratır.
+                  Her deneme, bir öncekinden daha iyi olma hissi sunar.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="concept__stats">
+
+            <div class="concept__stat-card">
+              <span class="concept__stat-value">90s</span>
+              <span class="concept__stat-label">Flow’a Giriş</span>
+              <p class="concept__stat-text">
+                Oyuncunun oyuna tam olarak odaklandığı ortalama süre.
+              </p>
+            </div>
+
+            <div class="concept__stat-card">
+              <span class="concept__stat-value">3</span>
+              <span class="concept__stat-label">Motivasyon Katmanı</span>
+              <p class="concept__stat-text">
+                Hedef, geri bildirim ve ilerleme hissinin dengeli birleşimi.
+              </p>
+            </div>
+
+            <div class="concept__stat-card">
+              <span class="concept__stat-value">∞</span>
+              <span class="concept__stat-label">Tekrar Oynanabilirlik</span>
+              <p class="concept__stat-text">
+                Basit görünen ancak ustalaşması zaman alan mekanikler.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="showcase">
+      <div class="showcase__container">
+
+        <div class="showcase__header">
+          <span class="showcase__badge">Oyun Tasarım Yaklaşımımız</span>
+          <h2 class="showcase__title">
+            Kısa Oyunlarda<br>
+            Neden Güçlüyüz
+          </h2>
+          <p class="showcase__lead">
+            Homa Games, kısa süreli mobil deneyimlerde ritim, kontrol ve tekrar
+            oynanabilirliği merkeze alan bir tasarım anlayışıyla çalışır.
+          </p>
+        </div>
+
+        <div class="showcase__list">
+
+          <article class="showcase-item">
+            <div class="showcase-item__media">
+              <img src="images/showcase1.png" alt="">
+            </div>
+            <div class="showcase-item__content">
+              <span class="showcase-item__index">01</span>
+              <h3 class="showcase-item__title">Ritim ve Akış</h3>
+              <p class="showcase-item__text">
+                Oyun temposu bilinçli olarak inşa edilir. İlk saniyelerde
+                yönlendiren, ilerledikçe yoğunlaşan bir yapı sayesinde oyuncu
+                kısa sürede flow durumuna girer.
+              </p>
+              <ul class="showcase-item__list">
+                <li>Kademeli tempo artışı</li>
+                <li>Net başlangıç yapısı</li>
+                <li>Kısa ama yoğun seanslar</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="showcase-item showcase-item--reverse">
+            <div class="showcase-item__media">
+              <img src="images/showcase2.png" alt="">
+            </div>
+            <div class="showcase-item__content">
+              <span class="showcase-item__index">02</span>
+              <h3 class="showcase-item__title">Net Geri Bildirim</h3>
+              <p class="showcase-item__text">
+                Yapılan her hamle anında hissedilir. Görsel ve mekanik geri
+                bildirimler, oyuncunun kontrol duygusunu sürekli canlı tutar.
+              </p>
+              <ul class="showcase-item__list">
+                <li>Anında tepki veren mekanikler</li>
+                <li>Belirsizlikten uzak oynanış</li>
+                <li>Davranış yönlendiren feedback</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="showcase-item">
+            <div class="showcase-item__media">
+              <img src="images/showcase3.png" alt="">
+            </div>
+            <div class="showcase-item__content">
+              <span class="showcase-item__index">03</span>
+              <h3 class="showcase-item__title">Tekrar Oynanabilirlik</h3>
+              <p class="showcase-item__text">
+                Basit kurallar, ustalık gerektiren yapılar oluşturur.
+                Oyuncu her denemede daha iyisini yapma motivasyonu hisseder.
+              </p>
+              <ul class="showcase-item__list">
+                <li>Kısa döngüler</li>
+                <li>Skor ve ilerleme hissi</li>
+                <li>Yüksek replay değeri</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="games">
+      <div class="games__container">
+
+        <div class="games__header">
+          <span class="games__badge">Homa Games Portföyü</span>
+          <h2 class="games__title">
+            Kısa Seanslar İçin<br>
+            Güçlü Mobil Oyunlar
+          </h2>
+          <p class="games__subtitle">
+            Homa Games tarafından geliştirilen bu oyunlar, birkaç dakikalık
+            molalarda bile net hedefler, akıcı tempo ve tatmin edici oynanış
+            sunmak üzere tasarlanmıştır.
+          </p>
+        </div>
+
+        <div class="games__grid">
+
+          <article class="game-card">
+            <div class="game-card__media">
+              <img src="images/game4.png" alt="">
+              <div class="game-card__labels">
+                <span class="label">RPG</span>
+                <span class="label">Strategy</span>
+              </div>
+            </div>
+
+            <div class="game-card__body">
+              <div class="game-card__head">
+                <h3 class="game-card__title">Soul Quest: Strateji RPG</h3>
+                <div class="game-card__rating">
+                  <span class="stars">★★★★☆</span>
+                  <span class="rate">4.5</span>
+                </div>
+              </div>
+
+              <p class="game-card__desc">
+                Karakter gelişimi ve taktiksel kararlar üzerine kurulu,
+                kısa görevlerle ilerleyen stratejik RPG deneyimi.
+              </p>
+
+              <ul class="game-card__features">
+                <li>Hızlı görev tabanlı oynanış</li>
+                <li>Karakter ve yetenek geliştirme</li>
+                <li>Dengeli strateji ve aksiyon</li>
+              </ul>
+
+              <div class="game-card__tags">
+                <span>RPG</span>
+                <span>Strategy</span>
+                <span>Progression</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card">
+            <div class="game-card__media">
+              <img src="images/game6.png" alt="">
+              <div class="game-card__labels">
+                <span class="label">Puzzle</span>
+                <span class="label">Stack</span>
+              </div>
+            </div>
+
+            <div class="game-card__body">
+              <div class="game-card__head">
+                <h3 class="game-card__title">Bolt Stack</h3>
+                <div class="game-card__rating">
+                  <span class="stars">★★★★☆</span>
+                  <span class="rate">4.2</span>
+                </div>
+              </div>
+
+              <p class="game-card__desc">
+                Zamanlama ve dikkat gerektiren, sade görünümlü ama
+                ustalaşması zor bir stacking bulmaca oyunu.
+              </p>
+
+              <ul class="game-card__features">
+                <li>Basit kontroller, derin mekanik</li>
+                <li>Kısa ama bağımlılık yapan seanslar</li>
+                <li>Refleks ve odak testi</li>
+              </ul>
+
+              <div class="game-card__tags">
+                <span>Puzzle</span>
+                <span>Reflex</span>
+                <span>Minimal</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card">
+            <div class="game-card__media">
+              <img src="images/game3.png" alt="">
+              <div class="game-card__labels">
+                <span class="label">Simülasyon</span>
+                <span class="label">Craft</span>
+              </div>
+            </div>
+
+            <div class="game-card__body">
+              <div class="game-card__head">
+                <h3 class="game-card__title">Craft Island – Woody Forest</h3>
+                <div class="game-card__rating">
+                  <span class="stars">★★★★☆</span>
+                  <span class="rate">4.4</span>
+                </div>
+              </div>
+
+              <p class="game-card__desc">
+                Doğadan ilham alan, sakin ama ilerleme hissi güçlü
+                bir inşa ve üretim deneyimi.
+              </p>
+
+              <ul class="game-card__features">
+                <li>Kaynak toplama ve üretim</li>
+                <li>Rahatlatıcı tempo</li>
+                <li>Uzun vadeli gelişim</li>
+              </ul>
+
+              <div class="game-card__tags">
+                <span>Simulation</span>
+                <span>Relax</span>
+                <span>Craft</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="values">
+      <div class="values__container">
+
+        <div class="values__header">
+          <span class="values__badge">Tasarım Yaklaşımımız</span>
+          <h2 class="values__title">
+            Kısa Oyunlar.<br>
+            Net Kararlar.
+            Güçlü Etki.
+          </h2>
+          <p class="values__subtitle">
+            Homa Games’te oyun tasarımı; sezgisel öğrenme, dengeli tempo
+            ve oyuncunun zamanına saygı üzerine kuruludur.
+          </p>
+        </div>
+
+        <div class="values__list">
+
+          <article class="value">
+            <span class="value__index">01</span>
+            <div class="value__content">
+              <h3 class="value__title">Hızlı Duygusal Tepki</h3>
+              <p class="value__text">
+                Oyunlarımız ilk saniyelerde oyuncuya net bir his verir.
+                Uzun açıklamalar yerine anında etki yaratan oynanış
+                tercih edilir.
+              </p>
+            </div>
+          </article>
+
+          <article class="value">
+            <span class="value__index">02</span>
+            <div class="value__content">
+              <h3 class="value__title">Bilinçli ve Dengeli Tasarım</h3>
+              <p class="value__text">
+                Her mekanik, belirli bir amaca hizmet eder.
+                Rastgele eklenen sistemler yerine sade ama kontrollü
+                bir yapı kurulur.
+              </p>
+            </div>
+          </article>
+
+          <article class="value">
+            <span class="value__index">03</span>
+            <div class="value__content">
+              <h3 class="value__title">Oyuncu ile Birlikte Gelişim</h3>
+              <p class="value__text">
+                Oyuncu davranışları ve geri bildirimler tasarım sürecinin
+                aktif bir parçasıdır. Oyunlar zamanla evrilir.
+              </p>
+            </div>
+          </article>
+
+          <article class="value value--accent">
+            <span class="value__index">04</span>
+            <div class="value__content">
+              <h3 class="value__title">Sağlıklı Oyun Ritmi</h3>
+              <p class="value__text">
+                Net hedefler, dengeli zorluk eğrisi ve sürdürülebilir
+                eğlence anlayışı önceliklidir.
+              </p>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="faq">
+      <div class="faq__container">
+
+        <div class="faq__header">
+          <span class="faq__badge">Merak Edilenler</span>
+          <h2 class="faq__title">
+            Oyunlarımız ve<br>
+            Tasarım Yaklaşımımız Hakkında
+          </h2>
+          <p class="faq__subtitle">
+            Homa Games’in oyun felsefesi, erişim modeli ve
+            oyuncu deneyimi hakkında sıkça sorulan sorular.
+          </p>
+        </div>
+
+        <div class="faq__list">
+
+          <div class="faq-item">
+            <button class="faq-item__question">
+              Homa Games nasıl bir stüdyo ve yaklaşımınız nedir?
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__answer">
+              <p>
+                Homa Games, kısa süreli mobil oyun deneyimleri üzerine
+                odaklanan bağımsız bir oyun stüdyosudur. Oyunlarımız,
+                hızlı başlayan yapıları, sezgisel kontrolleri ve
+                oyuncunun zamanını verimli kullanmayı amaçlayan
+                tasarım anlayışıyla şekillenir.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-item__question">
+              Oyunlarınız ücretsiz mi, ücretli içerikler var mı?
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__answer">
+              <p>
+                Tüm oyunlarımız ücretsiz olarak indirilebilir ve oynanabilir.
+                Bazı projelerde isteğe bağlı reklamlar veya ek içerikler
+                bulunabilir, ancak temel oynanış deneyimi hiçbir zaman
+                zorunlu ödemelere bağlı değildir.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-item__question">
+              Oynamak için hesap oluşturmam gerekiyor mu?
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__answer">
+              <p>
+                Hayır. Çoğu oyunumuz, herhangi bir kayıt veya hesap
+                oluşturmadan hemen oynanabilir. Bazı isteğe bağlı
+                özellikler ileride senkronizasyon veya kişisel ayarlar
+                için sunulabilir.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-item__question">
+              Oyunlar hangi cihazlarla uyumludur?
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__answer">
+              <p>
+                Oyunlarımız, güncel Android ve iOS cihazların büyük
+                çoğunluğunda sorunsuz çalışacak şekilde optimize edilir.
+                Düşük donanımlı cihazlarda dahi akıcı ve stabil bir
+                deneyim sunmayı hedefleriz.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-item__question">
+              Zorluk seviyesi nasıl ayarlanıyor?
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__answer">
+              <p>
+                Zorluk dengesi, oyuncunun oyuna adapte olma hızına göre
+                kademeli şekilde şekillenir. İlk adımlar erişilebilir,
+                ilerleyen aşamalar ise ustalık gerektirecek biçimde
+                tasarlanır.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-item__question">
+              Oyun seansları ne kadar sürüyor?
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__answer">
+              <p>
+                Oyunlarımız uzun süreli oturumlar gerektirmez.
+                Çoğu seviye veya oyun döngüsü birkaç dakika içinde
+                tamamlanabilir. Bu yapı, kısa molalar ve hareket halindeyken
+                oynamak için idealdir.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="cta">
+      <div class="cta__container">
+
+        <div class="cta__content">
+          <span class="cta__badge">Homa Games</span>
+          <h2 class="cta__title">
+            Kısa Oyunlar.<br>
+            Net Ritm.<br>
+            Gerçek Eğlence.
+          </h2>
+          <p class="cta__text">
+            Oyunlarımız, günün herhangi bir anında birkaç dakikalık
+            molaları anlamlı ve tatmin edici bir deneyime dönüştürmek
+            için tasarlanır. Hızlı öğren, akışa gir ve kendi ritminde oyna.
+          </p>
+        </div>
+
+        <div class="cta__actions">
+          <a href="games.html" class="cta__button cta__button--primary">
+            Oyunları Keşfet
+          </a>
+          <a href="contact.html" class="cta__button cta__button--secondary">
+            Bizimle İletişime Geç
+          </a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer__container">
+
+      <div class="footer__brand">
+        <div class="footer__logo">Homa Games</div>
+        <p class="footer__description">
+          Homa Games, kısa süreli mobil oyun deneyimlerine odaklanan
+          bağımsız bir oyun stüdyosudur. Oyunlarımız, oyuncunun zamanına
+          saygı duyan sade ama etkili oynanış yapılarıyla tasarlanır.
+        </p>
+        <div class="footer__contact">
+          <a href="mailto:contact@homagames.com">contact@homagames.com</a>
+        </div>
+      </div>
+
+      <div class="footer__columns">
+
+        <div class="footer__column">
+          <h4 class="footer__title">Navigasyon</h4>
+          <a href="index.html">Ana Sayfa</a>
+          <a href="games.html">Oyunlar</a>
+          <a href="about.html">Hakkımızda</a>
+          <a href="FAQ.html">SSS</a>
+        </div>
+
+        <div class="footer__column">
+          <h4 class="footer__title">İletişim</h4>
+          <a href="contact.html">Bize Ulaşın</a>
+          <a href="contact.html">Geri Bildirim</a>
+          <a href="contact.html">İş Birliği</a>
+        </div>
+
+        <div class="footer__column">
+          <h4 class="footer__title">Yasal</h4>
+          <a href="privacy.html">Gizlilik Politikası</a>
+          <a href="terms.html">Kullanım Şartları</a>
+          <a href="cookie.html">Çerez Politikası</a>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <span>© 2025 Homa Games. Tüm hakları saklıdır.</span>
+      <a href="#hero">Yukarı Dön</a>
+    </div>
+  </footer>
+
+</div>
+
+<div class="cookie" id="cookie">
+  <div class="cookie__content">
+    <h4 class="cookie__title">Daha iyi bir deneyim için çerezler</h4>
+    <p class="cookie__text">
+      Web sitemizin düzgün çalışması için zorunlu çerezler kullanıyoruz.
+      Ayrıca, deneyimi geliştirmek için isteğe bağlı çerezler de kullanılabilir.
+      Detaylar <a href="#">Gizlilik Politikası</a> içinde yer almaktadır.
+    </p>
+  </div>
+
+  <div class="cookie__actions">
+    <button class="cookie__btn cookie__btn--ghost" id="cookieSettings">
+      Ayarlar
+    </button>
+    <button class="cookie__btn cookie__btn--outline" id="cookieReject">
+      Reddet
+    </button>
+    <button class="cookie__btn cookie__btn--primary" id="cookieAccept">
+      Tümünü Kabul Et
+    </button>
+  </div>
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+
+    const stats = document.querySelector(".hero__stats");
+    const items = stats.querySelectorAll(".hero__stat-value");
+    const scrambleChars = "!<>-_\\/[]{}—=+*^?#________";
+    let started = false;
+
+    const animateCounter = (el) => {
+      const target = +el.dataset.count;
+      const suffix = el.dataset.suffix || "";
+      const duration = 1400;
+      const start = performance.now();
+
+      const tick = (now) => {
+        const progress = Math.min((now - start) / duration, 1);
+        const value = Math.floor(progress * target);
+        el.textContent = value.toLocaleString() + suffix;
+
+        if (progress < 1) requestAnimationFrame(tick);
+      };
+
+      requestAnimationFrame(tick);
+    };
+
+    const scrambleText = (el) => {
+      const finalText = el.dataset.text;
+      let frame = 0;
+      const totalFrames = 70;
+
+      const update = () => {
+        let output = "";
+
+        for (let i = 0; i < finalText.length; i++) {
+          if (i < frame / 10) {
+            output += finalText[i];
+          } else {
+            output += scrambleChars[Math.floor(Math.random() * scrambleChars.length)];
+          }
+        }
+
+        el.textContent = output;
+        frame++;
+
+        if (frame <= totalFrames) {
+          requestAnimationFrame(update);
+        } else {
+          el.textContent = finalText;
+        }
+      };
+
+      update();
+    };
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting && !started) {
+          started = true;
+
+          items.forEach(el => {
+            if (el.dataset.count) animateCounter(el);
+            if (el.dataset.text) scrambleText(el);
+          });
+
+          observer.disconnect();
+        }
+      });
+    }, { threshold: 0.4 });
+
+    observer.observe(stats);
+
+  });
+</script>
+
+
+<script src="main.js"></script>
+
+</body>
+</html>
